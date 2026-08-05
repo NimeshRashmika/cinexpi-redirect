@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta http-equiv="refresh" content="5;url=https://cinexpi.top" />
+  <title>We've Moved — cinexpi</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f1f5f9;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 48px 32px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    h1 span {
+      color: #38bdf8;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #cbd5e1;
+      margin-bottom: 32px;
+    }
+
+    .cta {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 15px 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(56, 189, 248, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      margin-bottom: 28px;
+    }
+
+    .cta:hover {
+      background: #7dd3fc;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(56, 189, 248, 0.45);
+    }
+
+    .countdown {
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    .countdown strong {
+      color: #f1f5f9;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 40px 20px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .cta {
+        width: 100%;
+        padding: 15px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Important Notice</span>
+    <h1>We have moved!<br />Our website is now located at <span>cinexpi.top</span>.</h1>
+    <p>You will be redirected automatically in <strong id="countdown">5</strong> seconds. If you are not redirected, use the button below.</p>
+    <a class="cta" href="https://cinexpi.top" target="_blank" rel="noopener noreferrer">Go to New Website</a>
+    <p class="countdown">You are being redirected to <strong>https://cinexpi.top</strong>...</p>
+  </main>
+
+  <script>
+    (function () {
+      var remaining = 5;
+      var el = document.getElementById("countdown");
+      var timer = setInterval(function () {
+        remaining -= 1;
+        if (el) el.textContent = String(remaining);
+        if (remaining <= 0) clearInterval(timer);
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>
